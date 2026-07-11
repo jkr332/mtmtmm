@@ -1,0 +1,8 @@
+{
+  "name": "크랙 대학교 공연예술학과 MT",
+  "description": "2026 신입생 MT 모바일 웹 앱 (Cloudflare Pages 배포용)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

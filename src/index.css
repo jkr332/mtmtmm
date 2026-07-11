@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hot-pink: #FF69B4;
+  --color-deep-pink: #FF1493;
+  --color-gold: #FFD700;
+  --color-wild-black: #050505;
+  --animate-bounce-slow: bounce 2s infinite;
+  --animate-pulse-fast: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+  overflow-x: hidden;
+  background-image: radial-gradient(circle at 50% 10%, #1a050a 0%, #000000 70%);
+}
+
+.font-jua {
+  font-family: 'Jua', sans-serif;
+}
+
+.font-serif-kr {
+  font-family: 'Noto Serif KR', serif;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.glass-panel {
+  background: rgba(20, 5, 10, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 105, 180, 0.2);
+  box-shadow: 0 4px 30px rgba(255, 20, 147, 0.1);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-outline {
+  text-shadow: -1px -1px 0 #FF1493, 1px -1px 0 #FF1493, -1px 1px 0 #FF1493, 1px 1px 0 #FF1493;
+}
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(255, 105, 180, 0.7);
+}
+
+/* Mobile Safe Area */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 20px);
+}
